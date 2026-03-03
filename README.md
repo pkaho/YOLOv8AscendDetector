@@ -1,6 +1,7 @@
 # 华为昇腾服务器YOLO适配
 
 >最后一次更新：2026/03/03
+>
 >[华为推理工具 ais_bench 下载地址](https://gitee.com/ascend/tools/blob/master/ais-bench_workload/tool/ais_bench/README.md#%E5%B7%A5%E5%85%B7%E5%AE%89%E8%A3%85%E6%96%B9%E5%BC%8F)
 
 ## 已适配项
