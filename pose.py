@@ -10,7 +10,7 @@ COLORS = np.random.uniform(0, 255, size=(len(CLASSES), 3))
 
 KEYPOINT_VISIBILITY_THRESHOLD = 0.5
 SKELETON = [
-    (0, 1), (0, 2),     # 鼻子 -> 左眼/右眼
+    (0, 1), (0, 2),     # 鼻子->左眼/右眼
     (1, 3), (2, 4),     # 左眼->左耳，右眼->右耳
     (5, 7), (7, 9),     # 左肩->左肘->左手腕
     (6, 8), (8, 10),    # 右肩->右肘->右手腕
